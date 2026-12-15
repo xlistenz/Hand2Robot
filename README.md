@@ -7,6 +7,14 @@
 > [!IMPORTANT]
 > The robot arm is a Three.js simulation. This project does not control a physical robot or motor. Camera frames are processed in the browser and are not uploaded or stored by this project.
 
+## Try it without a camera
+
+1. Open the [live demo](https://xlistenz.github.io/Hand2Robot/) and select **Robot Arm**.
+2. Choose **Demo** to watch the virtual arm run a repeating sequence. You do not need to start the camera.
+3. To try gesture control, switch to **Free** or **Precise**, then start the camera and allow access when prompted.
+
+**AI FPS** measures hand-tracking updates per second; **Render FPS** measures how often the scene is drawn. The arm can animate in Demo mode even when hand tracking is off.
+
 ## Features
 
 - Live webcam input with one MediaPipe Gesture Recognizer tracking both hands and their gestures together.
